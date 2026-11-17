@@ -1,0 +1,6 @@
+﻿parameter,value,unit,source,status
+annual_material_generated_t,,tonnes/year,,MISSING: do not estimate
+additional_fraction_diverted,,fraction 0..1,,MISSING: do not estimate
+net_benefit_per_diverted_t,,"EUR/tonne, net of non-collection treatment/material effects",,MISSING: do not estimate
+incremental_collection_cost_eur_year,,EUR/year,,MISSING: do not estimate
+annualised_infrastructure_cost_eur_year,,EUR/year,,MISSING: do not estimate

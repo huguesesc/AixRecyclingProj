@@ -1,0 +1,317 @@
+[
+  {
+    "sample_id": "C01",
+    "grid_id": "897850_6273150",
+    "status": "ok",
+    "network_m": 471.8758643054601,
+    "snap_m": 5.469562913520969,
+    "segment_id": 16772,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 5.477468738145789,
+        "osm_way_id": "27390556",
+        "name": "Rue de la Verrerie",
+        "highway": "pedestrian",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"pedestrian\", \"lit\": \"yes\", \"name\": \"Rue de la Verrerie\", \"name:oc\": \"Carriera de la Jutariá\", \"note\": \"D'après Google Street View, la rue a été mise en double sens entre juillet 2008 et mars 2011\", \"surface\": \"sett\"}"
+      },
+      {
+        "distance_m": 15.638271739646655,
+        "osm_way_id": "28078958",
+        "name": "Forum des Cardeurs",
+        "highway": "pedestrian",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"cycleway:both\": \"no\", \"highway\": \"pedestrian\", \"lit\": \"yes\", \"motor_vehicle\": \"designated\", \"name\": \"Forum des Cardeurs\", \"name:oc\": \"Carriera dei Cardaires\", \"oneway\": \"yes\", \"oneway:bicycle\": \"no\", \"surface\": \"sett\"}"
+      },
+      {
+        "distance_m": 17.677018558018375,
+        "osm_way_id": "359732515",
+        "name": "Rue de la Verrerie",
+        "highway": "pedestrian",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"cycleway:both\": \"no\", \"highway\": \"pedestrian\", \"lit\": \"yes\", \"name\": \"Rue de la Verrerie\", \"old_name\": \"Carriero De La Jutarie\", \"oneway\": \"yes\", \"oneway:bicycle\": \"no\", \"surface\": \"sett\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C02",
+    "grid_id": "898550_6273150",
+    "status": "snap_over_50m",
+    "network_m": null,
+    "snap_m": 55.78282440725542,
+    "segment_id": 196636,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 23.87910926720828,
+        "osm_way_id": "173182920",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 0,
+        "foot": null,
+        "access": "private",
+        "oneway_foot": null,
+        "tags_json": "{\"access\": \"private\", \"highway\": \"service\"}"
+      },
+      {
+        "distance_m": 40.94767275122261,
+        "osm_way_id": "173182910",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 0,
+        "foot": null,
+        "access": "private",
+        "oneway_foot": null,
+        "tags_json": "{\"access\": \"private\", \"highway\": \"service\"}"
+      },
+      {
+        "distance_m": 55.811428641301845,
+        "osm_way_id": "979886121",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"service\", \"smoothness\": \"excellent\", \"surface\": \"asphalt\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C03",
+    "grid_id": "897650_6273750",
+    "status": "no_route_to_retained_glass",
+    "network_m": null,
+    "snap_m": 21.02855914774463,
+    "segment_id": 188849,
+    "weak_component_nodes": 5,
+    "retained_glass_sites_in_weak_component": 0,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 20.098576564071635,
+        "osm_way_id": "61911329",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 0,
+        "foot": null,
+        "access": "private",
+        "oneway_foot": null,
+        "tags_json": "{\"access\": \"private\", \"highway\": \"service\"}"
+      },
+      {
+        "distance_m": 21.070965746090955,
+        "osm_way_id": "860734183",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 0,
+        "foot": null,
+        "access": "private",
+        "oneway_foot": null,
+        "tags_json": "{\"access\": \"private\", \"highway\": \"service\", \"service\": \"parking_aisle\"}"
+      },
+      {
+        "distance_m": 21.070965746090955,
+        "osm_way_id": "860734185",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"service\", \"surface\": \"asphalt\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C04",
+    "grid_id": "884050_6267550",
+    "status": "ok",
+    "network_m": 4817.698822783499,
+    "snap_m": 7.765305376111075,
+    "segment_id": 30142,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 7.797623043920509,
+        "osm_way_id": "34206913",
+        "name": "",
+        "highway": "track",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"track\", \"mtb:name\": \"La Corniche\", \"mtb:scale\": \"1\", \"tracktype\": \"grade4\"}"
+      },
+      {
+        "distance_m": 92.98591030889168,
+        "osm_way_id": "34206914",
+        "name": "",
+        "highway": "track",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"track\", \"tracktype\": \"grade4\"}"
+      },
+      {
+        "distance_m": 97.19110795665016,
+        "osm_way_id": "34206915",
+        "name": "",
+        "highway": "path",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"path\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C05",
+    "grid_id": "892850_6280750",
+    "status": "snap_over_50m",
+    "network_m": null,
+    "snap_m": 562.9185287826632,
+    "segment_id": 210550,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": []
+  },
+  {
+    "sample_id": "C06",
+    "grid_id": "890850_6270550",
+    "status": "no_route_to_retained_glass",
+    "network_m": null,
+    "snap_m": 49.72041719693473,
+    "segment_id": 45962,
+    "weak_component_nodes": 233,
+    "retained_glass_sites_in_weak_component": 0,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 49.71532439483897,
+        "osm_way_id": "99061181",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"service\"}"
+      },
+      {
+        "distance_m": 52.59093331961676,
+        "osm_way_id": "1246886561",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"service\"}"
+      },
+      {
+        "distance_m": 88.65788291761923,
+        "osm_way_id": "99061137",
+        "name": "",
+        "highway": "service",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"service\", \"lit\": \"no\", \"smoothness\": \"excellent\", \"surface\": \"asphalt\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C07",
+    "grid_id": "886350_6263550",
+    "status": "ok",
+    "network_m": 3125.8601144415234,
+    "snap_m": 16.15348532780402,
+    "segment_id": 108724,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 16.208693250366327,
+        "osm_way_id": "313737378",
+        "name": "",
+        "highway": "track",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"track\"}"
+      },
+      {
+        "distance_m": 45.779890551256386,
+        "osm_way_id": "1266043813",
+        "name": "",
+        "highway": "path",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"path\"}"
+      }
+    ]
+  },
+  {
+    "sample_id": "C08",
+    "grid_id": "891850_6278650",
+    "status": "ok",
+    "network_m": 1083.1663880565297,
+    "snap_m": 32.80404977493256,
+    "segment_id": 91543,
+    "weak_component_nodes": 290544,
+    "retained_glass_sites_in_weak_component": 342,
+    "nearest_reference_ways": [
+      {
+        "distance_m": 32.485387752581445,
+        "osm_way_id": "252820255",
+        "name": "",
+        "highway": "residential",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"residential\"}"
+      },
+      {
+        "distance_m": 66.84192851053372,
+        "osm_way_id": "252820256",
+        "name": "",
+        "highway": "residential",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"residential\"}"
+      },
+      {
+        "distance_m": 95.668851076272,
+        "osm_way_id": "685386553",
+        "name": "Chemin de la Bédoule",
+        "highway": "unclassified",
+        "way_predicate": 1,
+        "foot": null,
+        "access": null,
+        "oneway_foot": null,
+        "tags_json": "{\"highway\": \"unclassified\", \"maxspeed\": \"30\", \"name\": \"Chemin de la Bédoule\", \"ref:FR:FANTOIR\": \"130010264\"}"
+      }
+    ]
+  }
+]

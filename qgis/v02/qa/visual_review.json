@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "inspected_utc": "2026-10-11T21:13:49.630887+00:00",
+  "method": "Final PNGs opened and visually inspected by the assistant",
+  "checked": [
+    "Legible titles and legend",
+    "Entire commune visible",
+    "NULL represented separately in grey",
+    "Correct collection-point symbols per stream",
+    "No annotation overlap",
+    "Experimental/source/temporal limitations visible"
+  ],
+  "image_hashes": {
+    "qgis/apercu_baseline_legende.png": "bb951a9b28582f923c12a95910166ddbe4bacc3d6e534873626b7ed7fd9c7152",
+    "qgis/v02/apercu_population_verre.png": "bac1b9174f3f3c575dc0278a9ce927d53766b961c897e767cebc47366b47dbdf",
+    "qgis/v02/apercu_population_emballages.png": "814e0cad4d7b5fef23784f1253b6ffa26338b7f9a48390c7112177f99294d8fc",
+    "qgis/v02/apercu_population_biodechets.png": "0123cc7a5b73ef5d6e8d3863df092a34dc790ced13c89648cf4fa0b558e3edd4"
+  },
+  "export_warning": "QGIS/GDAL emitted PNG update-access warnings; image exports returned Success and final images are readable. No Desktop v02 mouse-interaction test performed."
+}

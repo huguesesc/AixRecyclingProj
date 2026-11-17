@@ -1,0 +1,399 @@
+{
+  "version": "v0.2",
+  "created_utc": "2026-10-11T20:53:33.305954+00:00",
+  "source_year": 2021,
+  "network_and_pav_year": 2026,
+  "source_scope": "Fiscal households, not census population; student and collective-residence bias",
+  "origins": "200m LAEA grid centres reprojected to EPSG:2154; BAN addresses unweighted and occupancy unknown",
+  "national_population_rows_scanned": 2324577,
+  "population_cells_intersecting": 2452,
+  "fiscal_individuals_intersecting_cells": 127186.0,
+  "boundary_cells": 167,
+  "fiscal_individuals_boundary_cells_unallocated": 2539.0,
+  "ban_address_origins": 15299,
+  "baseline_reproduction": {
+    "cells_checked": 18759,
+    "max_distance_error_m": 9.231428066414082e-09,
+    "max_snap_error_m": 0.0,
+    "statuses_match": true,
+    "classes_match": true,
+    "reserves_match": true
+  },
+  "metrics": {
+    "Verre": [
+      {
+        "scope": "fully_inside",
+        "denominator_fiscal_individuals": 124647.0,
+        "known_fiscal_individuals": 107491.0,
+        "unknown_fiscal_individuals": 17156.0,
+        "unknown_share": 0.13763668600126758,
+        "imputed_population_share": 0.11011897598819065,
+        "mean_m_among_calculable": 317.31087645665286,
+        "median_m_among_calculable": 239.5071462741303,
+        "p90_m_among_calculable": 589.9330309123491,
+        "statuses_fiscal_individuals": {
+          "ok": 107491.0,
+          "snap_over_50m": 11545.0,
+          "no_route_to_retained_destination": 5611.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 15864.5,
+            "known_under_share": 0.12727542580246617,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.26491211180373375
+          },
+          "250": {
+            "known_under_fiscal_individuals": 56766.5,
+            "known_under_share": 0.4554181007164232,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.5930547867176907
+          },
+          "500": {
+            "known_under_fiscal_individuals": 92503.0,
+            "known_under_share": 0.7421197461631648,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.8797564321644323
+          },
+          "750": {
+            "known_under_fiscal_individuals": 100671.0,
+            "known_under_share": 0.8076488002117981,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.9452854862130657
+          }
+        }
+      },
+      {
+        "scope": "centroid_in_aix",
+        "denominator_fiscal_individuals": 126212.0,
+        "known_fiscal_individuals": 108858.0,
+        "unknown_fiscal_individuals": 17354.0,
+        "unknown_share": 0.13749881152346846,
+        "imputed_population_share": 0.11257249706842455,
+        "mean_m_among_calculable": 321.2582671381863,
+        "median_m_among_calculable": 239.5071462741303,
+        "p90_m_among_calculable": 612.8972696002278,
+        "statuses_fiscal_individuals": {
+          "ok": 108858.0,
+          "snap_over_50m": 11741.0,
+          "no_route_to_retained_destination": 5613.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 15871.5,
+            "known_under_share": 0.12575270180331505,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.2632515133267835
+          },
+          "250": {
+            "known_under_fiscal_individuals": 57104.0,
+            "known_under_share": 0.4524450923842424,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.5899439039077108
+          },
+          "500": {
+            "known_under_fiscal_individuals": 93449.5,
+            "known_under_share": 0.7404169175672678,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.8779157290907362
+          },
+          "750": {
+            "known_under_fiscal_individuals": 101640.5,
+            "known_under_share": 0.8053156593667797,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.9428144708902482
+          }
+        }
+      }
+    ],
+    "Biflux": [
+      {
+        "scope": "fully_inside",
+        "denominator_fiscal_individuals": 124647.0,
+        "known_fiscal_individuals": 107491.0,
+        "unknown_fiscal_individuals": 17156.0,
+        "unknown_share": 0.13763668600126758,
+        "imputed_population_share": 0.11011897598819065,
+        "mean_m_among_calculable": 440.117616737584,
+        "median_m_among_calculable": 325.0369587253797,
+        "p90_m_among_calculable": 912.9827509810998,
+        "statuses_fiscal_individuals": {
+          "ok": 107491.0,
+          "snap_over_50m": 11545.0,
+          "no_route_to_retained_destination": 5611.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 12931.0,
+            "known_under_share": 0.10374096448370197,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.24137765048496956
+          },
+          "250": {
+            "known_under_fiscal_individuals": 40686.5,
+            "known_under_share": 0.3264137925501617,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.4640504785514292
+          },
+          "500": {
+            "known_under_fiscal_individuals": 77837.5,
+            "known_under_share": 0.6244634848813048,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.7621001708825724
+          },
+          "750": {
+            "known_under_fiscal_individuals": 93228.5,
+            "known_under_share": 0.7479401830770095,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.885576869078277
+          }
+        }
+      },
+      {
+        "scope": "centroid_in_aix",
+        "denominator_fiscal_individuals": 126212.0,
+        "known_fiscal_individuals": 108858.0,
+        "unknown_fiscal_individuals": 17354.0,
+        "unknown_share": 0.13749881152346846,
+        "imputed_population_share": 0.11257249706842455,
+        "mean_m_among_calculable": 451.42198518142084,
+        "median_m_among_calculable": 332.2014109907832,
+        "p90_m_among_calculable": 918.4281960576044,
+        "statuses_fiscal_individuals": {
+          "ok": 108858.0,
+          "snap_over_50m": 11741.0,
+          "no_route_to_retained_destination": 5613.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 12931.0,
+            "known_under_share": 0.10245460019649479,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.23995341171996323
+          },
+          "250": {
+            "known_under_fiscal_individuals": 40686.5,
+            "known_under_share": 0.322366336006085,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.45986514752955343
+          },
+          "500": {
+            "known_under_fiscal_individuals": 77929.0,
+            "known_under_share": 0.6174452508477799,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.7549440623712483
+          },
+          "750": {
+            "known_under_fiscal_individuals": 93342.0,
+            "known_under_share": 0.7395651760529902,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.8770639875764586
+          }
+        }
+      }
+    ],
+    "Biodechets": [
+      {
+        "scope": "fully_inside",
+        "denominator_fiscal_individuals": 124647.0,
+        "known_fiscal_individuals": 107491.0,
+        "unknown_fiscal_individuals": 17156.0,
+        "unknown_share": 0.13763668600126758,
+        "imputed_population_share": 0.11011897598819065,
+        "mean_m_among_calculable": 527.9898106936906,
+        "median_m_among_calculable": 347.613371106179,
+        "p90_m_among_calculable": 1049.7360057930578,
+        "statuses_fiscal_individuals": {
+          "ok": 107491.0,
+          "snap_over_50m": 11545.0,
+          "no_route_to_retained_destination": 5611.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 9039.0,
+            "known_under_share": 0.07251678740763917,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.21015347340890675
+          },
+          "250": {
+            "known_under_fiscal_individuals": 37600.0,
+            "known_under_share": 0.3016518648663827,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.43928855086765023
+          },
+          "500": {
+            "known_under_fiscal_individuals": 72089.0,
+            "known_under_share": 0.5783452469774644,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.7159819329787319
+          },
+          "750": {
+            "known_under_fiscal_individuals": 90222.5,
+            "known_under_share": 0.7238240791996599,
+            "unresolved_share": 0.13763668600126758,
+            "upper_bound_if_all_unknown_under": 0.8614607652009274
+          }
+        }
+      },
+      {
+        "scope": "centroid_in_aix",
+        "denominator_fiscal_individuals": 126212.0,
+        "known_fiscal_individuals": 108858.0,
+        "unknown_fiscal_individuals": 17354.0,
+        "unknown_share": 0.13749881152346846,
+        "imputed_population_share": 0.11257249706842455,
+        "mean_m_among_calculable": 536.2141662376584,
+        "median_m_among_calculable": 347.613371106179,
+        "p90_m_among_calculable": 1080.7496768492015,
+        "statuses_fiscal_individuals": {
+          "ok": 108858.0,
+          "snap_over_50m": 11741.0,
+          "no_route_to_retained_destination": 5613.0
+        },
+        "threshold_shares": {
+          "100": {
+            "known_under_fiscal_individuals": 9039.0,
+            "known_under_share": 0.07161759579120844,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.2091164073146769
+          },
+          "250": {
+            "known_under_fiscal_individuals": 37808.5,
+            "known_under_share": 0.2995634329540773,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.4370622444775457
+          },
+          "500": {
+            "known_under_fiscal_individuals": 72927.0,
+            "known_under_share": 0.5778135201090229,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.7153123316324914
+          },
+          "750": {
+            "known_under_fiscal_individuals": 91073.5,
+            "known_under_share": 0.7215914493075143,
+            "unresolved_share": 0.13749881152346846,
+            "upper_bound_if_all_unknown_under": 0.8590902608309828
+          }
+        }
+      }
+    ]
+  },
+  "diagnostic_glass_snap25": [
+    {
+      "scope": "fully_inside",
+      "denominator_fiscal_individuals": 124647.0,
+      "known_fiscal_individuals": 85984.5,
+      "unknown_fiscal_individuals": 38662.5,
+      "unknown_share": 0.31017593684565214,
+      "imputed_population_share": 0.11011897598819065,
+      "mean_m_among_calculable": 286.50309403602625,
+      "median_m_among_calculable": 227.5540970662377,
+      "p90_m_among_calculable": 529.7257329212895,
+      "statuses_fiscal_individuals": {
+        "ok": 85984.5,
+        "snap_over_50m": 35100.0,
+        "no_route_to_retained_destination": 3562.5
+      },
+      "threshold_shares": {
+        "100": {
+          "known_under_fiscal_individuals": 14421.0,
+          "known_under_share": 0.11569472189463044,
+          "unresolved_share": 0.31017593684565214,
+          "upper_bound_if_all_unknown_under": 0.42587065874028257
+        },
+        "250": {
+          "known_under_fiscal_individuals": 48624.0,
+          "known_under_share": 0.3900936243952923,
+          "unresolved_share": 0.31017593684565214,
+          "upper_bound_if_all_unknown_under": 0.7002695612409444
+        },
+        "500": {
+          "known_under_fiscal_individuals": 76450.0,
+          "known_under_share": 0.6133320497083764,
+          "unresolved_share": 0.31017593684565214,
+          "upper_bound_if_all_unknown_under": 0.9235079865540285
+        },
+        "750": {
+          "known_under_fiscal_individuals": 81992.5,
+          "known_under_share": 0.6577976204802362,
+          "unresolved_share": 0.31017593684565214,
+          "upper_bound_if_all_unknown_under": 0.9679735573258883
+        }
+      }
+    },
+    {
+      "scope": "centroid_in_aix",
+      "denominator_fiscal_individuals": 126212.0,
+      "known_fiscal_individuals": 87216.5,
+      "unknown_fiscal_individuals": 38995.5,
+      "unknown_share": 0.308968243907077,
+      "imputed_population_share": 0.11257249706842455,
+      "mean_m_among_calculable": 290.29786607239146,
+      "median_m_among_calculable": 228.1060586199954,
+      "p90_m_among_calculable": 530.4065823647559,
+      "statuses_fiscal_individuals": {
+        "ok": 87216.5,
+        "snap_over_50m": 35433.0,
+        "no_route_to_retained_destination": 3562.5
+      },
+      "threshold_shares": {
+        "100": {
+          "known_under_fiscal_individuals": 14428.0,
+          "known_under_share": 0.11431559598136469,
+          "unresolved_share": 0.308968243907077,
+          "upper_bound_if_all_unknown_under": 0.42328383988844165
+        },
+        "250": {
+          "known_under_fiscal_individuals": 48958.5,
+          "known_under_share": 0.38790685513263395,
+          "unresolved_share": 0.308968243907077,
+          "upper_bound_if_all_unknown_under": 0.696875099039711
+        },
+        "500": {
+          "known_under_fiscal_individuals": 77377.5,
+          "known_under_share": 0.6130756188001141,
+          "unresolved_share": 0.308968243907077,
+          "upper_bound_if_all_unknown_under": 0.9220438627071911
+        },
+        "750": {
+          "known_under_fiscal_individuals": 82920.0,
+          "known_under_share": 0.6569898266408899,
+          "unresolved_share": 0.308968243907077,
+          "upper_bound_if_all_unknown_under": 0.9659580705479669
+        }
+      }
+    }
+  ],
+  "method_comparison": "Original graph restrictions and 50m connectors unchanged; new origins and population weights. 25m run is a separate stricter sensitivity.",
+  "field_validation": "NOT EXECUTED",
+  "packaging_service": "PAV-only; home-collection geography unavailable",
+  "layer_counts": {
+    "population_200m": 2452,
+    "origines_population": 2452,
+    "adresses_ban": 15299,
+    "distances_origines": 109530,
+    "verre_seuil25_diagnostic": 2452,
+    "accessibilite_population": 7356,
+    "sites_routage_flux": 693,
+    "trajets_audit": 4,
+    "grille_flux_pav_100m": 37518
+  },
+  "route_counts": {
+    "Verre": {
+      "ok": 27037,
+      "snap_over_50m": 8881,
+      "no_route_to_retained_destination": 592
+    },
+    "Biflux": {
+      "ok": 27037,
+      "snap_over_50m": 8881,
+      "no_route_to_retained_destination": 592
+    },
+    "Biodechets": {
+      "ok": 27036,
+      "snap_over_50m": 8881,
+      "no_route_to_retained_destination": 593
+    }
+  }
+}

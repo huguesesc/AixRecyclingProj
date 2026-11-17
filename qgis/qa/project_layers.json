@@ -1,0 +1,233 @@
+[
+  {
+    "id": "boundary_d713efe1_b609_57cf_972b_4986f9eb5c7f",
+    "key": "boundary",
+    "table": "commune",
+    "name": "Limite d’Aix-en-Provence",
+    "group": "territoire",
+    "query": "",
+    "show": true,
+    "priority": 5,
+    "kind": "Polygon"
+  },
+  {
+    "id": "margin_03f956bf_17ea_562d_84cb_754b59908b1e",
+    "key": "margin",
+    "table": "marge_2km",
+    "name": "Marge de recherche des bornes — 2 km",
+    "group": "territoire",
+    "query": "",
+    "show": false,
+    "priority": 10,
+    "kind": "Polygon"
+  },
+  {
+    "id": "roads_62e206d9_2adc_5375_bad8_12f55c17a8ac",
+    "key": "roads",
+    "table": "fond_voies",
+    "name": "Rues et chemins — repères locaux",
+    "group": "réseau et repères",
+    "query": "",
+    "show": true,
+    "priority": 6,
+    "kind": "Line"
+  },
+  {
+    "id": "network_92895ca5_77bd_588a_b19d_f6da824fb082",
+    "key": "network",
+    "table": "reseau_calcul",
+    "name": "Segments retenus pour le calcul v0.1",
+    "group": "réseau et repères",
+    "query": "",
+    "show": false,
+    "priority": 4,
+    "kind": "Line"
+  },
+  {
+    "id": "excluded_ways_dde1cf56_9a37_57cc_8ca6_bebb7ee637d9",
+    "key": "excluded_ways",
+    "table": "fond_voies",
+    "name": "Voies rejetées par le filtre de calcul",
+    "group": "réseau et repères",
+    "query": "\"way_predicate\" = 0",
+    "show": false,
+    "priority": 4,
+    "kind": "Line"
+  },
+  {
+    "id": "pav_Verre_a6a97385_3637_5c42_9b57_c6fa9863dfef",
+    "key": "pav_Verre",
+    "table": "collecte",
+    "name": "Verre",
+    "group": "collecte par flux",
+    "query": "\"stream\" = 'Verre'",
+    "show": true,
+    "priority": 3,
+    "kind": "Point"
+  },
+  {
+    "id": "pav_Biflux_6f0f0a5a_8d5e_595f_9d9b_2510aedec810",
+    "key": "pav_Biflux",
+    "table": "collecte",
+    "name": "Emballages et papiers",
+    "group": "collecte par flux",
+    "query": "\"stream\" = 'Biflux'",
+    "show": false,
+    "priority": 3,
+    "kind": "Point"
+  },
+  {
+    "id": "pav_Biodechets_908f7670_103b_55ab_969f_42afd5823b8e",
+    "key": "pav_Biodechets",
+    "table": "collecte",
+    "name": "Biodéchets",
+    "group": "collecte par flux",
+    "query": "\"stream\" = 'Biodechets'",
+    "show": false,
+    "priority": 3,
+    "kind": "Point"
+  },
+  {
+    "id": "pav_OM_217aec9c_9f66_587c_8eeb_7b01c981cd85",
+    "key": "pav_OM",
+    "table": "collecte",
+    "name": "OM — inventaire partiel",
+    "group": "collecte par flux",
+    "query": "\"stream\" = 'OM'",
+    "show": false,
+    "priority": 3,
+    "kind": "Point"
+  },
+  {
+    "id": "pav_Textile_bb6000b1_bbff_52a2_b36c_8190a4d17e63",
+    "key": "pav_Textile",
+    "table": "collecte",
+    "name": "Textiles",
+    "group": "collecte par flux",
+    "query": "\"stream\" = 'Textile'",
+    "show": false,
+    "priority": 3,
+    "kind": "Point"
+  },
+  {
+    "id": "distance_f177e3ff_caad_57c0_a4a7_414b1b44cb22",
+    "key": "distance",
+    "table": "grille_verre",
+    "name": "Distance aller estimée — 100 m — sans pondération démographique",
+    "group": "accessibilité au verre",
+    "query": "\"status\" = 'ok'",
+    "show": true,
+    "priority": 9,
+    "kind": "Polygon"
+  },
+  {
+    "id": "missing_ec660f86_8bf5_51cd_a4ff_0735a6cd93f7",
+    "key": "missing",
+    "table": "grille_verre",
+    "name": "Calcul indisponible — gris ≠ distance élevée",
+    "group": "accessibilité au verre",
+    "query": "\"network_m\" IS NULL",
+    "show": true,
+    "priority": 8,
+    "kind": "Polygon"
+  },
+  {
+    "id": "far_acc76391_ffc6_5d91_963d_62f93b82a8f1",
+    "key": "far",
+    "table": "grille_verre",
+    "name": "Hors raccordement maximal de 50 m",
+    "group": "contrôle qualité",
+    "query": "\"status\" = 'snap_over_50m'",
+    "show": false,
+    "priority": 2,
+    "kind": "Polygon"
+  },
+  {
+    "id": "noroute_4954852e_e78e_565f_bf38_dc8f4a0a0b04",
+    "key": "noroute",
+    "table": "grille_verre",
+    "name": "Sans trajet vers une borne retenue",
+    "group": "contrôle qualité",
+    "query": "\"status\" = 'no_route_to_retained_glass'",
+    "show": false,
+    "priority": 2,
+    "kind": "Polygon"
+  },
+  {
+    "id": "margin_flags_33c2c8af_e7c1_5ee0_a7dc_d6519348c8ac",
+    "key": "margin_flags",
+    "table": "grille_verre",
+    "name": "Réserve — marge géographique",
+    "group": "contrôle qualité",
+    "query": "\"boundary_uncertain\" = 1",
+    "show": false,
+    "priority": 2,
+    "kind": "Polygon"
+  },
+  {
+    "id": "omitted_flags_e61e60fa_7eed_558b_bd5d_63dd9cb67b08",
+    "key": "omitted_flags",
+    "table": "grille_verre",
+    "name": "Réserve — borne exclue",
+    "group": "contrôle qualité",
+    "query": "\"omitted_site_uncertain\" = 1",
+    "show": false,
+    "priority": 2,
+    "kind": "Polygon"
+  },
+  {
+    "id": "excluded_pav_b6f4a5fc_cc91_52c5_b7f2_6c621c2fe509",
+    "key": "excluded_pav",
+    "table": "sites_verre",
+    "name": "pav129531 — exclue — raccordement 99,6 m",
+    "group": "contrôle qualité",
+    "query": "\"id\" = 'pav129531'",
+    "show": true,
+    "priority": 0,
+    "kind": "Point"
+  },
+  {
+    "id": "connector_c84d2de1_c902_5894_8e63_66e1463e1387",
+    "key": "connector",
+    "table": "raccordements_bornes",
+    "name": "Raccordement exclu — non validé sur le terrain",
+    "group": "contrôle qualité",
+    "query": "\"routing_included\" = 0",
+    "show": true,
+    "priority": 1,
+    "kind": "Line"
+  },
+  {
+    "id": "samples_1a82eebe_3641_5d0b_8bbe_94ac5d74c9e2",
+    "key": "samples",
+    "table": "echantillon_qa",
+    "name": "Échantillon de contrôle spatial (8 cas)",
+    "group": "contrôle qualité",
+    "query": "",
+    "show": false,
+    "priority": 0,
+    "kind": "Point"
+  },
+  {
+    "id": "sample_connectors_4b091b29_fc35_56ee_bd38_36ce8d49a076",
+    "key": "sample_connectors",
+    "table": "raccordements_qa",
+    "name": "Raccordements des cas de contrôle",
+    "group": "contrôle qualité",
+    "query": "",
+    "show": false,
+    "priority": 1,
+    "kind": "Line"
+  },
+  {
+    "id": "centres_501a323b_ea18_5de3_b88b_039f4caa5e9c",
+    "key": "centres",
+    "table": "centres_grille",
+    "name": "Centres de calcul — identifiants et valeurs",
+    "group": "contrôle qualité",
+    "query": "",
+    "show": false,
+    "priority": 2,
+    "kind": "Point"
+  }
+]

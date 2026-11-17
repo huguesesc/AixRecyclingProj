@@ -1,0 +1,12 @@
+{
+  "status": "NOT_ESTIMATED",
+  "missing_parameters": [
+    "annual_material_generated_t",
+    "additional_fraction_diverted",
+    "net_benefit_per_diverted_t",
+    "incremental_collection_cost_eur_year",
+    "annualised_infrastructure_cost_eur_year"
+  ],
+  "avoided_missorted_tonnes": null,
+  "net_annual_social_benefit_eur": null
+}

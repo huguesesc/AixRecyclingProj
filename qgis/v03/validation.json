@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "executed_utc": "2026-10-21T10:41:21.213986+00:00",
+  "command": ".venv\\Scripts\\python.exe -B scripts/validate_v03.py",
+  "checks": {
+    "protected_before": {
+      "original": 42,
+      "v02_delivery": 31
+    },
+    "disk_counts_uniqueness_nulls_unicode_csv_json": "PASS: 104 / 416 / 350; entrée round-trip",
+    "source_hashes": 10,
+    "sqlite_integrity_and_layer_crs": "PASS",
+    "independent_fiona_selection": {
+      "BAN_by_case": {
+        "C01": 55,
+        "P3": 10,
+        "P1": 6,
+        "C03": 6,
+        "P4": 8,
+        "P2": 7
+      },
+      "cells": 12,
+      "BAN": 92
+    },
+    "connector_and_component_verification": {
+      "max_snap_error_m": 4.662226160689897e-10,
+      "weak_components": 731
+    },
+    "independent_graph_splitting_416_rows": {
+      "max_error_m": 5.471179065352771e-10,
+      "seconds": {
+        "o50_d50": 3.393,
+        "o25_d50": 3.514,
+        "o50_d25": 3.205,
+        "o25_d25": 3.516
+      }
+    },
+    "unmodified_archived_v02_solver_50_50": {
+      "max_error_m": 5.471179065352771e-10,
+      "seconds": 5.47
+    },
+    "threshold_decomposition_and_monotonicity": {
+      "origin_only_new_missing_ids": [
+        "BASE:891850_6278650",
+        "CRS3035RES200mN2276000E3943600",
+        "CRS3035RES200mN2278400E3953000"
+      ],
+      "destination_only_changes": []
+    },
+    "protected_after": {
+      "original": 42,
+      "v02_delivery": 31
+    },
+    "producer_cli_idempotence": {
+      "command": [
+        "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\scripts\\audit_v03.py"
+      ],
+      "seconds": 10.029,
+      "byte_and_mtime_unchanged": true,
+      "stdout": {
+        "status": "PASS",
+        "elapsed_seconds": 8.286,
+        "created": [],
+        "unchanged": 5,
+        "summary": {
+          "version": "v0.3-audit",
+          "origin_count": 104,
+          "centre_count": 12,
+          "BAN_count": 92,
+          "BAN_case_counts": {
+            "P1": 6,
+            "P2": 7,
+            "P3": 10,
+            "P4": 8,
+            "C01": 55,
+            "C02": 0,
+            "C03": 6,
+            "C04": 0,
+            "C05": 0,
+            "C06": 0,
+            "C07": 0,
+            "C08": 0
+          },
+          "scenario_rows": 416,
+          "glass_sites": 350,
+          "physical_graph_nodes": 301806,
+          "physical_directed_edges": 637882,
+          "weak_component_count": 731,
+          "component_id_rule": "WCC: plus lexicographically smallest physical node ID",
+          "scenarios": [
+            {
+              "scenario_id": "o50_d50",
+              "origin_threshold_m": 50,
+              "destination_threshold_m": 50,
+              "total": 104,
+              "statuses": {
+                "ok": 90,
+                "no_route_to_retained_destination": 10,
+                "origin_connector_over_threshold": 4
+              },
+              "class_transitions": {
+                "1->1": 13,
+                "0->0": 11,
+                "2->2": 38,
+                "7->7": 14,
+                "3->3": 25,
+                "6->6": 2,
+                "5->5": 1
+              }
+            },
+            {
+              "scenario_id": "o25_d50",
+              "origin_threshold_m": 25,
+              "destination_threshold_m": 50,
+              "total": 104,
+              "statuses": {
+                "ok": 87,
+                "no_route_to_retained_destination": 9,
+                "origin_connector_over_threshold": 8
+              },
+              "class_transitions": {
+                "1->1": 12,
+                "0->0": 11,
+                "2->2": 37,
+                "7->7": 14,
+                "3->3": 25,
+                "6->6": 2,
+                "5->7": 1,
+                "1->7": 1,
+                "2->7": 1
+              }
+            },
+            {
+              "scenario_id": "o50_d25",
+              "origin_threshold_m": 50,
+              "destination_threshold_m": 25,
+              "total": 104,
+              "statuses": {
+                "ok": 90,
+                "no_route_to_retained_destination": 10,
+                "origin_connector_over_threshold": 4
+              },
+              "class_transitions": {
+                "1->1": 13,
+                "0->0": 11,
+                "2->2": 38,
+                "7->7": 14,
+                "3->3": 25,
+                "6->6": 2,
+                "5->5": 1
+              }
+            },
+            {
+              "scenario_id": "o25_d25",
+              "origin_threshold_m": 25,
+              "destination_threshold_m": 25,
+              "total": 104,
+              "statuses": {
+                "ok": 87,
+                "no_route_to_retained_destination": 9,
+                "origin_connector_over_threshold": 8
+              },
+              "class_transitions": {
+                "1->1": 12,
+                "0->0": 11,
+                "2->2": 37,
+                "7->7": 14,
+                "3->3": 25,
+                "6->6": 2,
+                "5->7": 1,
+                "1->7": 1,
+                "2->7": 1
+              }
+            }
+          ],
+          "expected_checkpoint_discrepancies": [],
+          "v02_max_distance_error_m": 5.470610631164163e-10,
+          "protected_file_counts": {
+            "original": 42,
+            "v02_delivery": 31
+          },
+          "field_status": "NOT_VISITED",
+          "legal_access": "UNVERIFIED",
+          "representative_sample": false
+        }
+      },
+      "stderr": ""
+    },
+    "protected_after_cli_rerun": {
+      "original": 42,
+      "v02_delivery": 31
+    }
+  },
+  "elapsed_seconds": 44.136,
+  "verified_artifact_sha256": {
+    "audit.json": "6eac8186fe5d18f946d91d45ffbbaa3a090e3fc283e9764ea09626491ee9d8cc",
+    "origins.csv": "a99648c5843ff92c60f1ed5ccb1cf8fe9f8ffb7d0a0310444f15d7de81c16e6e",
+    "scenario_comparison.csv": "7891a6b7805146f69b4de1510f17147d4675a6ccbedeb27ea6f0b3a793cd9b3e",
+    "glass_sites.csv": "b9534e579f53dc54e574d05f6b5897aa02d68a98dbaac1b8d563b6c622f00631",
+    "source_hashes.json": "841c350f1f2dd53323dbb30fc3826cf09ecf6941f2af202a4f6133b936c02784"
+  },
+  "validator_sha256": "276dd6893748325bf5a6e226d227ea6a4b24894f326b735021226504a970dae3",
+  "field_validation": "NOT_EXECUTED",
+  "native_qgis_validation": "NOT_RUN: tabular audit only; no new QGIS project",
+  "caution": "PASS verifies implementation and disk data, not occupied entrances or legal walking access."
+}

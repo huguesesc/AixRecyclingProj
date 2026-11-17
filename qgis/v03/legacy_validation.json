@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "executed_utc": "2026-10-21T10:41:31.253524+00:00",
+  "checks": {
+    "original_files_unchanged": 42,
+    "new_source_hashes": "PASS",
+    "integrity_crs_counts": "PASS",
+    "population_source_values_centroids_unallocated_border_and_unweighted_addresses": "PASS",
+    "exhaustive_baseline_reproduction": {
+      "cells": 18759,
+      "max_error_m": 9.231428066414082e-09
+    },
+    "weighted_statistics_independently_recomputed": "PASS",
+    "connector_thresholds_and_excluded_destination": "PASS",
+    "all_new_geometries_and_four_route_lengths": "PASS",
+    "qgz_relative_local_sources": "PASS",
+    "economic_missing_inputs_refused_and_invalid_coefficients_rejected": "PASS"
+  },
+  "not_executed": [
+    "Field visits",
+    "Occupied residential entrance verification",
+    "Causal recycling response estimation",
+    "Social cost estimation"
+  ],
+  "execution_note": "Full legacy validator; only report-write suppressed and SQLite opened read-only in memory; source script unchanged.",
+  "integration_checks": {
+    "field_primary_cases": 14,
+    "field_coordinates_match_saved_sources": true,
+    "candidate_reference_ids_valid": true,
+    "all_field_records_unvisited": true,
+    "blank_observation_columns": 23,
+    "historical_hashes_rechecked": 73,
+    "edited_documents_utf8": "PASS",
+    "local_markdown_links_checked": 59,
+    "missing_local_links": [],
+    "v03_rows": 416,
+    "v03_origins": 104
+  }
+}

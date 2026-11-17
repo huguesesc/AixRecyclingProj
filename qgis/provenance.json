@@ -1,0 +1,40 @@
+{
+  "baseline": "v0.1, 2026-10-01",
+  "source_manifest": [
+    {
+      "file": "poi_metadata.json",
+      "source": "https://data.ampmetropole.fr/api/explore/v2.1/catalog/datasets/mdmp-2-0-compilation-de-l-ensemble-des-poi",
+      "retrieved_at": "2026-10-01T08:33:23.974732+00:00",
+      "sha256": "96b67ee1f0ac1f0b61264f2bcd1ad33d12d1b03d6c684e84efe1408d1ed8bab7"
+    },
+    {
+      "file": "poi_all.json",
+      "source": "https://data.ampmetropole.fr/api/explore/v2.1/catalog/datasets/mdmp-2-0-compilation-de-l-ensemble-des-poi",
+      "retrieved_at": "2026-10-01T08:33:29.933882+00:00",
+      "sha256": "2e5dd665683f87ab32db3492f55eca44e6c44d9a5384dd643231c6f53b262529"
+    },
+    {
+      "file": "aix_boundary.geojson",
+      "source": "https://geo.api.gouv.fr/communes/13001?geometry=contour&format=geojson",
+      "retrieved_at": "2026-10-01T08:33:30.240937+00:00",
+      "sha256": "7beef9a5563136700213edc3dfd9f09436ae046b21c244dedd2b38928b7095a8"
+    }
+  ],
+  "osm_manifest": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "query": "[out:json][timeout:180];way[\"highway\"](43.428053441200646,5.24483395165235,43.64396438709463,5.531015458665172);(._;>;);out body;",
+    "retrieved_at": "2026-10-01T09:08:45.465997+00:00",
+    "sha256": "2070e827bf330754fb8cd400d36c3484288830b1de99f38c783ce627df89a2fa",
+    "osm_base": {
+      "timestamp_osm_base": "2026-10-01T09:06:03Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": 387010
+  },
+  "metric_crs": "EPSG:2154",
+  "geojson_source_crs": "EPSG:4326",
+  "collection_license": "AMP compiled layer: unresolved; no publication",
+  "osm_license": "ODbL, OpenStreetMap contributors",
+  "trajectory_values": "Copied without recalculation from glass_grid_100m.csv",
+  "input_hashes": "qa/input_hashes.json"
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-11",
+  "status": "BLOCKED: Windows Application Control prevents QGIS 4.2.3 from starting; project read and native rendering NOT EXECUTED",
+  "installed_version_from_shortcut": "4.2.3",
+  "installation": "C:/Program Files/QGIS 4.2.3",
+  "shortcut": "C:/Users/Public/Desktop/QGIS 4.2.3/QGIS Desktop 4.2.3.lnk",
+  "pyqgis_attempt": {
+    "launcher": "C:/Program Files/QGIS 4.2.3/bin/python-qgis.bat",
+    "script": "qgis/native_check.py",
+    "result": "ImportError: DLL load failed while importing _core: An Application Control policy has blocked this file.",
+    "project_read_executed": false
+  },
+  "desktop_snapshot_attempt": {
+    "executable": "C:/Program Files/QGIS 4.2.3/bin/qgis-bin.exe",
+    "mode": "--snapshot --width 1600 --height 1600 --project aix_recycling_access.qgz; isolated profile; no plugins",
+    "window_title_observed": "Error loading QGIS",
+    "image_produced": false,
+    "project_read_confirmed": false
+  },
+  "windows_event_evidence": {
+    "log": "Microsoft-Windows-CodeIntegrity/Operational",
+    "event_ids": [3033, 3077],
+    "desktop_event_local_time": "2026-10-11 20:37:48",
+    "python_event_local_time": "2026-10-11 20:36:15",
+    "policy_id": "{0283ac0f-fff1-49ae-ada1-8a933130cad6}",
+    "blocked_files": [
+      "C:/Program Files/QGIS 4.2.3/apps/qgis/bin/qgis_core.dll",
+      "C:/Program Files/QGIS 4.2.3/apps/qt6/bin/Qt6Widgets.dll"
+    ],
+    "reason": "Files do not meet the Enterprise signing level requirements or violate code integrity policy."
+  },
+  "data_revalidation_attempt": {
+    "script": "qgis/validate_package.py",
+    "result": "ImportError: DLL load failed while importing _env: An Application Control policy has blocked this file.",
+    "dependency": "Fiona",
+    "full_data_checks_executed_on_this_attempt": false,
+    "previous_successful_full_validation": "2026-10-01"
+  },
+  "security_settings_modified": false,
+  "next_required_condition": "The installed QGIS application must be able to start under the existing Windows security policy before native project validation can run."
+}

@@ -1,0 +1,486 @@
+{
+  "status": "PASS",
+  "executed_utc": "2026-10-11T21:11:54.223368+00:00",
+  "qgis_version": "4.2.3-Belém do Pará",
+  "baseline": {
+    "layers": [
+      {
+        "name": "Biodéchets",
+        "count": 106,
+        "valid": true
+      },
+      {
+        "name": "Calcul indisponible — gris ≠ distance élevée",
+        "count": 8436,
+        "valid": true
+      },
+      {
+        "name": "Centres de calcul — identifiants et valeurs",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Distance aller estimée — 100 m — sans pondération démographique",
+        "count": 10323,
+        "valid": true
+      },
+      {
+        "name": "Emballages et papiers",
+        "count": 306,
+        "valid": true
+      },
+      {
+        "name": "Hors raccordement maximal de 50 m",
+        "count": 7969,
+        "valid": true
+      },
+      {
+        "name": "Limite d’Aix-en-Provence",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Marge de recherche des bornes — 2 km",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "OM — inventaire partiel",
+        "count": 55,
+        "valid": true
+      },
+      {
+        "name": "Réserve — borne exclue",
+        "count": 215,
+        "valid": true
+      },
+      {
+        "name": "Réserve — marge géographique",
+        "count": 893,
+        "valid": true
+      },
+      {
+        "name": "Raccordement exclu — non validé sur le terrain",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Raccordements des cas de contrôle",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "Rues et chemins — repères locaux",
+        "count": 49142,
+        "valid": true
+      },
+      {
+        "name": "Sans trajet vers une borne retenue",
+        "count": 467,
+        "valid": true
+      },
+      {
+        "name": "Segments retenus pour le calcul v0.1",
+        "count": 318941,
+        "valid": true
+      },
+      {
+        "name": "Textiles",
+        "count": 20,
+        "valid": true
+      },
+      {
+        "name": "Verre",
+        "count": 351,
+        "valid": true
+      },
+      {
+        "name": "Voies rejetées par le filtre de calcul",
+        "count": 5177,
+        "valid": true
+      },
+      {
+        "name": "Échantillon de contrôle spatial (8 cas)",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "pav129531 — exclue — raccordement 99,6 m",
+        "count": 1,
+        "valid": true
+      }
+    ],
+    "layouts": [
+      "Baseline v0.1 — export"
+    ],
+    "bookmarks": 2,
+    "all_valid": true,
+    "crs": "EPSG:2154"
+  },
+  "v02": {
+    "layers": [
+      {
+        "name": "Address glass distances · unweighted",
+        "count": 15299,
+        "valid": true
+      },
+      {
+        "name": "BAN addresses · occupancy unknown; no population weights",
+        "count": 15299,
+        "valid": true
+      },
+      {
+        "name": "Biodéchets",
+        "count": 106,
+        "valid": true
+      },
+      {
+        "name": "Boundary cells · population allocation unresolved",
+        "count": 167,
+        "valid": true
+      },
+      {
+        "name": "Calcul indisponible — gris ≠ distance élevée",
+        "count": 8436,
+        "valid": true
+      },
+      {
+        "name": "Centres de calcul — identifiants et valeurs",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Distance aller estimée — 100 m — sans pondération démographique",
+        "count": 10323,
+        "valid": true
+      },
+      {
+        "name": "Emballages et papiers",
+        "count": 306,
+        "valid": true
+      },
+      {
+        "name": "Excluded routing destinations by stream",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Food waste · 100m grid · PAV-only",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Food waste · drop-off ONLY",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Glass · 200m fiscal-cell centroid distance",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Glass · 25m connector diagnostic; not primary result",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Hors raccordement maximal de 50 m",
+        "count": 7969,
+        "valid": true
+      },
+      {
+        "name": "INSEE source-flagged cells · inspect documentation",
+        "count": 1733,
+        "valid": true
+      },
+      {
+        "name": "Limite d’Aix-en-Provence",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Marge de recherche des bornes — 2 km",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "OM — inventaire partiel",
+        "count": 55,
+        "valid": true
+      },
+      {
+        "name": "Packaging · 100m grid · PAV-only",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Packaging · drop-off ONLY; home service not mapped",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Population-cell origins · NOT dwelling entrances",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Réserve — borne exclue",
+        "count": 215,
+        "valid": true
+      },
+      {
+        "name": "Réserve — marge géographique",
+        "count": 893,
+        "valid": true
+      },
+      {
+        "name": "Raccordement exclu — non validé sur le terrain",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Raccordements des cas de contrôle",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "Reconstructed audit routes · not field-verified",
+        "count": 4,
+        "valid": true
+      },
+      {
+        "name": "Rues et chemins — repères locaux",
+        "count": 49142,
+        "valid": true
+      },
+      {
+        "name": "Sans trajet vers une borne retenue",
+        "count": 467,
+        "valid": true
+      },
+      {
+        "name": "Segments retenus pour le calcul v0.1",
+        "count": 318941,
+        "valid": true
+      },
+      {
+        "name": "Textiles",
+        "count": 20,
+        "valid": true
+      },
+      {
+        "name": "Verre",
+        "count": 351,
+        "valid": true
+      },
+      {
+        "name": "Voies rejetées par le filtre de calcul",
+        "count": 5177,
+        "valid": true
+      },
+      {
+        "name": "Échantillon de contrôle spatial (8 cas)",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "pav129531 — exclue — raccordement 99,6 m",
+        "count": 1,
+        "valid": true
+      }
+    ],
+    "layouts": [
+      "Glass · v0.2",
+      "Packaging · drop-off only · v0.2",
+      "Food waste · drop-off only · v0.2"
+    ],
+    "bookmarks": 2,
+    "all_valid": true,
+    "crs": "EPSG:2154"
+  },
+  "relocated_copy": {
+    "layers": [
+      {
+        "name": "Address glass distances · unweighted",
+        "count": 15299,
+        "valid": true
+      },
+      {
+        "name": "BAN addresses · occupancy unknown; no population weights",
+        "count": 15299,
+        "valid": true
+      },
+      {
+        "name": "Biodéchets",
+        "count": 106,
+        "valid": true
+      },
+      {
+        "name": "Boundary cells · population allocation unresolved",
+        "count": 167,
+        "valid": true
+      },
+      {
+        "name": "Calcul indisponible — gris ≠ distance élevée",
+        "count": 8436,
+        "valid": true
+      },
+      {
+        "name": "Centres de calcul — identifiants et valeurs",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Distance aller estimée — 100 m — sans pondération démographique",
+        "count": 10323,
+        "valid": true
+      },
+      {
+        "name": "Emballages et papiers",
+        "count": 306,
+        "valid": true
+      },
+      {
+        "name": "Excluded routing destinations by stream",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Food waste · 100m grid · PAV-only",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Food waste · drop-off ONLY",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Glass · 200m fiscal-cell centroid distance",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Glass · 25m connector diagnostic; not primary result",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Hors raccordement maximal de 50 m",
+        "count": 7969,
+        "valid": true
+      },
+      {
+        "name": "INSEE source-flagged cells · inspect documentation",
+        "count": 1733,
+        "valid": true
+      },
+      {
+        "name": "Limite d’Aix-en-Provence",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Marge de recherche des bornes — 2 km",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "OM — inventaire partiel",
+        "count": 55,
+        "valid": true
+      },
+      {
+        "name": "Packaging · 100m grid · PAV-only",
+        "count": 18759,
+        "valid": true
+      },
+      {
+        "name": "Packaging · drop-off ONLY; home service not mapped",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Population-cell origins · NOT dwelling entrances",
+        "count": 2452,
+        "valid": true
+      },
+      {
+        "name": "Réserve — borne exclue",
+        "count": 215,
+        "valid": true
+      },
+      {
+        "name": "Réserve — marge géographique",
+        "count": 893,
+        "valid": true
+      },
+      {
+        "name": "Raccordement exclu — non validé sur le terrain",
+        "count": 1,
+        "valid": true
+      },
+      {
+        "name": "Raccordements des cas de contrôle",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "Reconstructed audit routes · not field-verified",
+        "count": 4,
+        "valid": true
+      },
+      {
+        "name": "Rues et chemins — repères locaux",
+        "count": 49142,
+        "valid": true
+      },
+      {
+        "name": "Sans trajet vers une borne retenue",
+        "count": 467,
+        "valid": true
+      },
+      {
+        "name": "Segments retenus pour le calcul v0.1",
+        "count": 318941,
+        "valid": true
+      },
+      {
+        "name": "Textiles",
+        "count": 20,
+        "valid": true
+      },
+      {
+        "name": "Verre",
+        "count": 351,
+        "valid": true
+      },
+      {
+        "name": "Voies rejetées par le filtre de calcul",
+        "count": 5177,
+        "valid": true
+      },
+      {
+        "name": "Échantillon de contrôle spatial (8 cas)",
+        "count": 8,
+        "valid": true
+      },
+      {
+        "name": "pav129531 — exclue — raccordement 99,6 m",
+        "count": 1,
+        "valid": true
+      }
+    ],
+    "layouts": [
+      "Glass · v0.2",
+      "Packaging · drop-off only · v0.2",
+      "Food waste · drop-off only · v0.2"
+    ],
+    "bookmarks": 2,
+    "all_valid": true,
+    "crs": "EPSG:2154"
+  },
+  "desktop_baseline": "User screenshot confirms desktop rendering on 2026-10-11",
+  "desktop_v02_interaction": "Not manually exercised; native provider reopening and layout export executed"
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-01",
+  "renderer": "Matplotlib, reading delivered GeoPackage",
+  "native_qgis_review": "NOT_EXECUTED: no QGIS installation detected",
+  "inspected_files": ["../apercu_accessibilite.png", "../controle_spatial.png"],
+  "checks": {
+    "main_map": "PASS: municipal outline, local roads, seven classes and separate grey missing values visible",
+    "center_detail": "PASS: street context, glass locations and cells distinguishable",
+    "legend_and_notes": "PASS: labels legible, no overlapping statistics after layout correction; experimental, one-way, 100 m and population caveats present",
+    "diagnostic_panels": "PASS: eight cells, rejected destination and geometric connectors inspected",
+    "external_tile_background": "ABSENT"
+  },
+  "limits": "No native QGIS rendering or interaction check; no validation of real-world pedestrian access."
+}

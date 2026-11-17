@@ -1,0 +1,269 @@
+{
+  "visibility": "restricted",
+  "fields": [
+    {
+      "name": "id",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "Id",
+      "type": "text"
+    },
+    {
+      "name": "pointgeo",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "PointGeo",
+      "type": "geo_point_2d"
+    },
+    {
+      "name": "producer",
+      "description": null,
+      "annotations": {},
+      "label": "Producteur",
+      "type": "text"
+    },
+    {
+      "name": "datemaj",
+      "description": null,
+      "annotations": {},
+      "label": "Date de mise à jour",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "description": null,
+      "annotations": {},
+      "label": "Nom",
+      "type": "text"
+    },
+    {
+      "name": "codeinsee",
+      "description": null,
+      "annotations": {
+        "multivalued": ","
+      },
+      "label": "Code Insee",
+      "type": "text"
+    },
+    {
+      "name": "address",
+      "description": null,
+      "annotations": {},
+      "label": "Adresse",
+      "type": "text"
+    },
+    {
+      "name": "images",
+      "description": null,
+      "annotations": {},
+      "label": "images",
+      "type": "text"
+    },
+    {
+      "name": "fields",
+      "description": null,
+      "annotations": {},
+      "label": "fields",
+      "type": "text"
+    },
+    {
+      "name": "parametre0",
+      "description": null,
+      "annotations": {
+        "facet": true
+      },
+      "label": "Parametre0",
+      "type": "text"
+    },
+    {
+      "name": "parametre1",
+      "description": null,
+      "annotations": {
+        "facet": true,
+        "multivalued": ","
+      },
+      "label": "Parametre1",
+      "type": "text"
+    },
+    {
+      "name": "parametre2",
+      "description": null,
+      "annotations": {
+        "multivalued": ","
+      },
+      "label": "Parametre2",
+      "type": "text"
+    },
+    {
+      "name": "datemajpy",
+      "description": null,
+      "annotations": {
+        "facet": true
+      },
+      "label": "DateMajPy",
+      "type": "text"
+    },
+    {
+      "name": "codepostal",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "CodePostal",
+      "type": "text"
+    },
+    {
+      "name": "commune",
+      "description": null,
+      "annotations": {},
+      "label": "Commune",
+      "type": "text"
+    },
+    {
+      "name": "telephone",
+      "description": null,
+      "annotations": {},
+      "label": "Téléphone",
+      "type": "text"
+    },
+    {
+      "name": "description",
+      "description": null,
+      "annotations": {},
+      "label": "Description",
+      "type": "text"
+    },
+    {
+      "name": "url1",
+      "description": null,
+      "annotations": {},
+      "label": "Url1",
+      "type": "text"
+    },
+    {
+      "name": "credit1",
+      "description": null,
+      "annotations": {},
+      "label": "Crédit",
+      "type": "text"
+    },
+    {
+      "name": "siteweb",
+      "description": null,
+      "annotations": {},
+      "label": "Site Web",
+      "type": "text"
+    },
+    {
+      "name": "mail",
+      "description": null,
+      "annotations": {},
+      "label": "Mail",
+      "type": "text"
+    },
+    {
+      "name": "horairestexte",
+      "description": null,
+      "annotations": {},
+      "label": "HorairesTexte",
+      "type": "text"
+    }
+  ],
+  "dataset_id": "mdmp-2-0-compilation-de-l-ensemble-des-poi",
+  "dataset_uid": "da_j3lqlt",
+  "has_records": true,
+  "features": [
+    "analyze",
+    "geo"
+  ],
+  "attachments": [],
+  "alternative_exports": [],
+  "data_visible": true,
+  "metas": {
+    "default": {
+      "title": "[ALR3] Compilation de l'ensemble des POI actifs Déchets (Poi)",
+      "description": "<p>jeu de données servant à la recherche par mot clé dans le menu des lieux utiles dédié aux déchets </p>",
+      "theme": [
+        "Service"
+      ],
+      "keyword": [
+        "alr3"
+      ],
+      "license": null,
+      "license_url": null,
+      "language": "fr",
+      "metadata_languages": [
+        "fr"
+      ],
+      "timezone": null,
+      "modified": "2023-11-29T14:07:59+00:00",
+      "modified_updates_on_metadata_change": false,
+      "modified_updates_on_data_change": false,
+      "data_processed": "2026-10-01T05:05:06+00:00",
+      "metadata_processed": "2026-10-01T05:45:17.633000+00:00",
+      "geographic_reference": null,
+      "geographic_reference_auto": false,
+      "territory": null,
+      "geometry_types": [
+        "Point"
+      ],
+      "bbox": {
+        "type": "Feature",
+        "geometry": {
+          "coordinates": [
+            [
+              [
+                5.741592273116112,
+                43.748499965295196
+              ],
+              [
+                4.768818598240614,
+                43.748499965295196
+              ],
+              [
+                4.768818598240614,
+                43.16733429674059
+              ],
+              [
+                5.741592273116112,
+                43.16733429674059
+              ],
+              [
+                5.741592273116112,
+                43.748499965295196
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "properties": {}
+      },
+      "publisher": "Métropole Aix-Marseille Provence",
+      "references": null,
+      "records_count": 14186,
+      "attributions": null,
+      "source_domain": null,
+      "source_domain_title": null,
+      "source_domain_address": null,
+      "source_dataset": null,
+      "shared_catalog": null,
+      "federated": false,
+      "parent_domain": null,
+      "update_frequency": null
+    },
+    "custom": {
+      "periodicite": null,
+      "filtre-applique-au-jeu-de-donnees": null,
+      "service": null,
+      "direction": null,
+      "type-dacces": [
+        "Accès restreint groupe fermé - Publié"
+      ],
+      "date-de-publication": null
+    }
+  }
+}

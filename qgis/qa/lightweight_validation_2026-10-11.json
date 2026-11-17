@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-11",
+  "checks": "Python standard library and read-only SQLite; no QGIS or GDAL geometry validation",
+  "original_hashes_unchanged": 42,
+  "gis_and_preview_hashes_unchanged": [
+    "aix_recycling_access.qgz",
+    "aix_recycling_access.gpkg",
+    "apercu_accessibilite.png",
+    "controle_spatial.png"
+  ],
+  "spatial_tables": 11,
+  "metric_crs": "EPSG:2154",
+  "grid_status": {
+    "no_route_to_retained_glass": 467,
+    "ok": 10323,
+    "snap_over_50m": 7969
+  },
+  "grid_distances_statuses_classes_compared_exhaustively_to_csv": 18759,
+  "missing_distances": 8436,
+  "project_sources_resolved": 21,
+  "native_QGIS": "BLOCKED by Windows Application Control",
+  "full_Fiona_geometry_validation_today": "BLOCKED by Windows Application Control"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "poi_metadata.json",
+    "source": "https://data.ampmetropole.fr/api/explore/v2.1/catalog/datasets/mdmp-2-0-compilation-de-l-ensemble-des-poi",
+    "retrieved_at": "2026-10-01T08:33:23.974732+00:00",
+    "sha256": "96b67ee1f0ac1f0b61264f2bcd1ad33d12d1b03d6c684e84efe1408d1ed8bab7"
+  },
+  {
+    "file": "poi_all.json",
+    "source": "https://data.ampmetropole.fr/api/explore/v2.1/catalog/datasets/mdmp-2-0-compilation-de-l-ensemble-des-poi",
+    "retrieved_at": "2026-10-01T08:33:29.933882+00:00",
+    "sha256": "2e5dd665683f87ab32db3492f55eca44e6c44d9a5384dd643231c6f53b262529"
+  },
+  {
+    "file": "aix_boundary.geojson",
+    "source": "https://geo.api.gouv.fr/communes/13001?geometry=contour&format=geojson",
+    "retrieved_at": "2026-10-01T08:33:30.240937+00:00",
+    "sha256": "7beef9a5563136700213edc3dfd9f09436ae046b21c244dedd2b38928b7095a8"
+  }
+]

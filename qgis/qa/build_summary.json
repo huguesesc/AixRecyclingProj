@@ -1,0 +1,39 @@
+{
+  "qgis_detected": false,
+  "qgis_native_validation": "NOT_EXECUTED",
+  "fiona": "1.10.1",
+  "gdal": "3.9.1",
+  "grid_status": {
+    "ok": 10323,
+    "snap_over_50m": 7969,
+    "no_route_to_retained_glass": 467
+  },
+  "class_counts": {
+    "6": 2421,
+    "7": 8436,
+    "5": 2955,
+    "4": 1078,
+    "3": 1088,
+    "2": 1487,
+    "1": 1016,
+    "0": 278
+  },
+  "rounded_distance_changes_class_count": 10,
+  "rounded_distance_changes_class_ids": [
+    "896050_6267950",
+    "895550_6270550",
+    "887650_6270650",
+    "898150_6270750",
+    "892850_6270850",
+    "898650_6271350",
+    "899550_6272350",
+    "897550_6273150",
+    "896650_6274350",
+    "892150_6278850"
+  ],
+  "source_predicate_sha256": "377b50651310c7a6a9f6f8854615a3ffd97049c8deac4141b3bf616f3361aec0",
+  "network_physical_segments": 318941,
+  "network_used_ways": 43965,
+  "max_snap_error_m": 4.6287063071304146e-10,
+  "sample_count": 8
+}

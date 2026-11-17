@@ -1,0 +1,9 @@
+﻿sample_id,reason,grid_id,distance_m,aerial_m,status,reserve,classe,color,network_m,aerial_exact_m,snap_m,x,y,boundary_uncertain,omitted_site_uncertain,class_code
+C01,Centre / ok,897850_6273150,472,343,ok,Raccordements à vérifier sur le terrain,250–500 m,#7fcdbb,471.8758643054601,342.75188679988855,5.469562913520969,897850.0,6273150.0,0,0,2
+C02,Centre / snap_over_50m,898550_6273150,,156,snap_over_50m,Raccordements à vérifier sur le terrain,Non calculé,#b8b8b8,,155.74493415148575,55.78282440725542,898550.0,6273150.0,0,0,7
+C03,Centre / no_route_to_retained_glass,897650_6273750,,126,no_route_to_retained_glass,Raccordements à vérifier sur le terrain,Non calculé,#b8b8b8,,125.8333855882637,21.02855914774463,897650.0,6273750.0,0,0,7
+C04,Périphérie / ok,884050_6267550,4818,3688,ok,Point hors marge potentiellement plus proche,≥ 2 km,#0c2c84,4817.698822783499,3687.6629121587825,7.765305376111075,884050.0,6267550.0,1,0,6
+C05,Périphérie / snap_over_50m,892850_6280750,,1506,snap_over_50m,Raccordements à vérifier sur le terrain,Non calculé,#b8b8b8,,1505.6486522962389,562.9185287826632,892850.0,6280750.0,0,0,7
+C06,Périphérie / no_route_to_retained_glass,890850_6270550,,1263,no_route_to_retained_glass,Raccordements à vérifier sur le terrain,Non calculé,#b8b8b8,,1263.3176500500674,49.72041719693473,890850.0,6270550.0,0,0,7
+C07,boundary_uncertain,886350_6263550,3126,1382,ok,Point hors marge potentiellement plus proche,≥ 2 km,#0c2c84,3125.8601144415234,1381.5205078997544,16.15348532780402,886350.0,6263550.0,1,0,6
+C08,omitted_site_uncertain,891850_6278650,1083,457,ok,Borne exclue du réseau potentiellement plus proche,1–2 km,#225ea8,1083.1663880565297,456.8644785786417,32.80404977493256,891850.0,6278650.0,0,1,5

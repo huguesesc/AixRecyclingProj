@@ -1,0 +1,11 @@
+{
+  "source": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:180];way[\"highway\"](43.428053441200646,5.24483395165235,43.64396438709463,5.531015458665172);(._;>;);out body;",
+  "retrieved_at": "2026-10-01T09:08:45.465997+00:00",
+  "sha256": "2070e827bf330754fb8cd400d36c3484288830b1de99f38c783ce627df89a2fa",
+  "osm_base": {
+    "timestamp_osm_base": "2026-10-01T09:06:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": 387010
+}

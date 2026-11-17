@@ -1,0 +1,257 @@
+{
+  "commune": {
+    "count": 1,
+    "bounds": [
+      883613.974495219,
+      6263484.68697144,
+      902635.897398954,
+      6283657.4100875
+    ],
+    "schema": {
+      "properties": {
+        "code_insee": "str",
+        "nom": "str"
+      },
+      "geometry": "MultiPolygon"
+    },
+    "crs": "EPSG:2154"
+  },
+  "marge_2km": {
+    "count": 1,
+    "bounds": [
+      881614.096534219,
+      6261485.31620582,
+      904633.981947958,
+      6285657.38128306
+    ],
+    "schema": {
+      "properties": {
+        "buffer_m": "int"
+      },
+      "geometry": "MultiPolygon"
+    },
+    "crs": "EPSG:2154"
+  },
+  "collecte": {
+    "count": 839,
+    "bounds": [
+      882967.7786,
+      6262525.4453,
+      903061.592,
+      6285420.5049
+    ],
+    "schema": {
+      "properties": {
+        "id": "str",
+        "stream": "str",
+        "address": "str",
+        "commune": "str",
+        "source_date": "str",
+        "inside_aix": "int",
+        "declared_aix": "int"
+      },
+      "geometry": "Point"
+    },
+    "crs": "EPSG:2154"
+  },
+  "sites_verre": {
+    "count": 350,
+    "bounds": [
+      882967.778599999,
+      6262525.44530001,
+      902995.418700002,
+      6285420.5049
+    ],
+    "schema": {
+      "properties": {
+        "id": "str",
+        "stream": "str",
+        "address": "str",
+        "commune": "str",
+        "source_date": "str",
+        "member_ids": "str",
+        "containers": "int",
+        "inside_aix": "int",
+        "snap_m": "float",
+        "routing_included": "int"
+      },
+      "geometry": "Point"
+    },
+    "crs": "EPSG:2154"
+  },
+  "grille_verre": {
+    "count": 18759,
+    "bounds": [
+      883613.974495219,
+      6263500.0,
+      902600.0,
+      6283657.4100875
+    ],
+    "schema": {
+      "properties": {
+        "grid_id": "str",
+        "distance_m": "int",
+        "aerial_m": "int",
+        "status": "str",
+        "reserve": "str",
+        "classe": "str",
+        "color": "str",
+        "network_m": "float",
+        "aerial_exact_m": "float",
+        "snap_m": "float",
+        "x": "float",
+        "y": "float",
+        "boundary_uncertain": "int",
+        "omitted_site_uncertain": "int",
+        "class_code": "int"
+      },
+      "geometry": "MultiPolygon"
+    },
+    "crs": "EPSG:2154"
+  },
+  "centres_grille": {
+    "count": 18759,
+    "bounds": [
+      883650.0,
+      6263550.0,
+      902550.0,
+      6283650.0
+    ],
+    "schema": {
+      "properties": {
+        "grid_id": "str",
+        "distance_m": "int",
+        "aerial_m": "int",
+        "status": "str",
+        "reserve": "str",
+        "classe": "str",
+        "color": "str",
+        "network_m": "float",
+        "aerial_exact_m": "float",
+        "snap_m": "float",
+        "x": "float",
+        "y": "float",
+        "boundary_uncertain": "int",
+        "omitted_site_uncertain": "int",
+        "class_code": "int"
+      },
+      "geometry": "Point"
+    },
+    "crs": "EPSG:2154"
+  },
+  "fond_voies": {
+    "count": 49142,
+    "bounds": [
+      879310.145275172,
+      6260832.89539422,
+      906485.901712369,
+      6287038.59175491
+    ],
+    "schema": {
+      "properties": {
+        "osm_way_id": "str",
+        "name": "str",
+        "highway": "str",
+        "way_predicate": "int",
+        "foot": "str",
+        "access": "str",
+        "oneway_foot": "str",
+        "tags_json": "str"
+      },
+      "geometry": "LineString"
+    },
+    "crs": "EPSG:2154"
+  },
+  "reseau_calcul": {
+    "count": 318941,
+    "bounds": [
+      879310.128188911,
+      6260832.86180647,
+      906485.903149218,
+      6287038.58040512
+    ],
+    "schema": {
+      "properties": {
+        "segment_id": "int",
+        "node_a": "str",
+        "node_b": "str",
+        "allow_ab": "int",
+        "allow_ba": "int",
+        "length_m": "float",
+        "osm_way_ids": "str"
+      },
+      "geometry": "LineString"
+    },
+    "crs": "EPSG:2154"
+  },
+  "raccordements_bornes": {
+    "count": 350,
+    "bounds": [
+      882966.881050052,
+      6262525.07467111,
+      903004.580911486,
+      6285420.5049
+    ],
+    "schema": {
+      "properties": {
+        "id": "str",
+        "snap_m": "float",
+        "routing_included": "int",
+        "segment_id": "int"
+      },
+      "geometry": "LineString"
+    },
+    "crs": "EPSG:2154"
+  },
+  "echantillon_qa": {
+    "count": 8,
+    "bounds": [
+      884050.0,
+      6263550.0,
+      898550.0,
+      6280750.0
+    ],
+    "schema": {
+      "properties": {
+        "sample_id": "str",
+        "reason": "str",
+        "grid_id": "str",
+        "distance_m": "int",
+        "aerial_m": "int",
+        "status": "str",
+        "reserve": "str",
+        "classe": "str",
+        "color": "str",
+        "network_m": "float",
+        "aerial_exact_m": "float",
+        "snap_m": "float",
+        "x": "float",
+        "y": "float",
+        "boundary_uncertain": "int",
+        "omitted_site_uncertain": "int",
+        "class_code": "int"
+      },
+      "geometry": "Point"
+    },
+    "crs": "EPSG:2154"
+  },
+  "raccordements_qa": {
+    "count": 8,
+    "bounds": [
+      884050.0,
+      6263545.2224803,
+      898550.0,
+      6281059.33296521
+    ],
+    "schema": {
+      "properties": {
+        "sample_id": "str",
+        "grid_id": "str",
+        "snap_m": "float",
+        "status": "str"
+      },
+      "geometry": "LineString"
+    },
+    "crs": "EPSG:2154"
+  }
+}

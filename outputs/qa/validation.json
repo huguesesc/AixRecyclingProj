@@ -1,0 +1,13 @@
+{
+  "projection_independent_formula_max_error_m": 3.754281321679498e-09,
+  "projection_roundtrip": "pass",
+  "unique_grid_ids": 18759,
+  "missing_preserved_as_missing": "pass",
+  "network_ge_aerial": "pass",
+  "grid_geometry_valid": "pass",
+  "no_external_tile_requests": "pass",
+  "local_map_assets": "pass",
+  "browser_visual_qa": "unavailable: no browser provided by CUA",
+  "static_visual_qa": "overview PNG inspected separately",
+  "source_hashes": "pass"
+}

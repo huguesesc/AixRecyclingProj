@@ -1,0 +1,101 @@
+[
+  {
+    "file": "insee_200m_page.html",
+    "url": "https://www.insee.fr/fr/statistiques/8735162?sommaire=8735243",
+    "final_url": "https://www.insee.fr/fr/statistiques/8735162?sommaire=8735243",
+    "role": "Filosofi 2021 200m official download page",
+    "license_note": "INSEE public statistical data; preserve attribution and methodological restrictions",
+    "downloaded_utc": "2026-10-11T20:48:55.642434+00:00",
+    "bytes": 70330,
+    "sha256": "ae5bbf2ed7f8a1e281468bba90fc8618cadc99899751f8a528d09c9c847b8d29",
+    "last_modified": null
+  },
+  {
+    "file": "filosofi2021_200m_csv.zip",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8735162/Filosofi2021_carreaux_200m_csv.zip",
+    "final_url": "https://www.insee.fr/fr/statistiques/fichier/8735162/Filosofi2021_carreaux_200m_csv.zip",
+    "role": "Fiscal population 2021; no claim of census population",
+    "license_note": "INSEE statistical data; attribution required",
+    "downloaded_utc": "2026-10-11T20:50:24.157531+00:00",
+    "bytes": 91614618,
+    "sha256": "5935efb1b734ee49e2335bd546b18b8086cd718ebb8e6edc4cf70a89554ea8a3",
+    "last_modified": null
+  },
+  {
+    "file": "filosofi2021_documentation.pdf",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8735106/documentation_donnees-carroyees_filosofi2021.pdf",
+    "final_url": "https://www.insee.fr/fr/statistiques/fichier/8735106/documentation_donnees-carroyees_filosofi2021.pdf",
+    "role": "Population scope, student bias, imputation, source CRS",
+    "license_note": "INSEE documentation; local research copy",
+    "downloaded_utc": "2026-10-11T20:50:24.937483+00:00",
+    "bytes": 754571,
+    "sha256": "bf2b5cf63453a83e27b3dbe9f2c06d70302d81d5218d19dd4989d9e70356fd18",
+    "last_modified": null
+  },
+  {
+    "file": "ban_13.csv.gz",
+    "url": "https://adresse.data.gouv.fr/data/ban/adresses/latest/csv/adresses-13.csv.gz",
+    "final_url": "https://adresse.data.gouv.fr/data/ban/adresses/latest/csv/adresses-13.csv.gz",
+    "role": "Address inspection origins; NOT residential household counts",
+    "license_note": "BAN Licence Ouverte 2.0; preserve attribution",
+    "downloaded_utc": "2026-10-11T20:50:28.093619+00:00",
+    "bytes": 18882972,
+    "sha256": "f4d9ca552e80827d433f8b330dc311a70903d5a9d56bd8824c65593e7df54b4f",
+    "last_modified": "Fri, 09 Oct 2026 02:13:31 GMT"
+  },
+  {
+    "file": "ban_documentation.html",
+    "url": "https://doc.adresse.data.gouv.fr/docs/documentation-generale/utiliser-la-base-adresse-nationale/les-fichiers-de-la-base-adresse-nationale",
+    "final_url": "https://doc.adresse.data.gouv.fr/docs/documentation-generale/utiliser-la-base-adresse-nationale/les-fichiers-de-la-base-adresse-nationale",
+    "role": "BAN schema and coordinate meaning",
+    "license_note": "Official documentation; local research copy",
+    "downloaded_utc": "2026-10-11T20:50:28.622494+00:00",
+    "bytes": 24824,
+    "sha256": "02e8effdc4c8c0d960d1771300b515e6359552021185be4374b593c727637375",
+    "last_modified": "Fri, 09 Oct 2026 09:22:18 GMT"
+  },
+  {
+    "file": "amp_service.html",
+    "url": "https://dechets.ampmetropole.fr/particuliers/je-trie-je-recycle/je-trie-en-borne-de-tri/",
+    "final_url": "https://dechets.ampmetropole.fr/particuliers/je-trie-je-recycle/je-trie-en-borne-de-tri/",
+    "role": "Document home collection coexistence with drop-off points",
+    "license_note": "AMP compiled inventory licence remains unresolved",
+    "downloaded_utc": "2026-10-11T20:50:29.388108+00:00",
+    "bytes": 93651,
+    "sha256": "cd608bbec23528da726b6eeed4214238bf3a918b868bbe24c6aebd778868531d",
+    "last_modified": "Sun, 11 Oct 2026 20:39:53 GMT"
+  },
+  {
+    "file": "amp_rpqs_2024.pdf",
+    "url": "https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_5_2B_RPQS_DECHETS_2024.pdf",
+    "final_url": "https://plui.ampmetropole.fr/assets/documents/PLUi_CT2_5_2B_RPQS_DECHETS_2024.pdf",
+    "role": "Annual service report; commune-level tonnage and collection modalities",
+    "license_note": "Local research copy; not a licence for compiled PAV redistribution",
+    "downloaded_utc": "2026-10-11T20:50:31.636354+00:00",
+    "bytes": 19463918,
+    "sha256": "054f57fd8d6a40c385acf6c6ea9e1db59f7cbc480d7e30e93a62e37f0e9e812c",
+    "last_modified": "Wed, 18 Feb 2026 14:34:55 GMT"
+  },
+  {
+    "file": "literature_berglund_2022.html",
+    "url": "https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2022.875811/full",
+    "final_url": "https://www.frontiersin.org/journals/sustainable-cities/articles/10.3389/frsc.2022.875811/full",
+    "role": "Original household study; literature appraisal",
+    "license_note": "CC BY journal article; paraphrase and cite",
+    "downloaded_utc": "2026-10-11T20:59:15.543932+00:00",
+    "bytes": 755830,
+    "sha256": "30c43e034a27e1620ce4e577ed8f9b0a8a578f1b3c567d05d513e0e520dd84e1",
+    "last_modified": null
+  },
+  {
+    "file": "literature_li_2020.pdf",
+    "url": "https://cris.brighton.ac.uk/ws/portalfiles/portal/15237219/WM_2020_Li_Distance_is_a_barrier_to_recycling.pdf",
+    "final_url": "https://cris.brighton.ac.uk/ws/portalfiles/portal/15237219/WM_2020_Li_Distance_is_a_barrier_to_recycling.pdf",
+    "role": "Accepted manuscript from author institutional repository",
+    "license_note": "Local research copy; no republication of manuscript",
+    "downloaded_utc": "2026-10-11T20:59:16.118883+00:00",
+    "bytes": 499127,
+    "sha256": "a8e8d1286eb38e9c2def6d2189429bffb10fcf3d3b245aba7bfd6557c1e10a82",
+    "last_modified": "Wed, 10 Sep 2025 19:09:32 GMT"
+  }
+]

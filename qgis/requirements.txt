@@ -1,0 +1,4 @@
+# Paquet separé ; ne remplace pas les dependances du prototype.
+fiona==1.10.1
+shapely==2.1.2
+matplotlib==3.11.2

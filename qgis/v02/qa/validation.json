@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "executed_utc": "2026-10-11T21:11:18.025108+00:00",
+  "checks": {
+    "original_files_unchanged": 42,
+    "new_source_hashes": "PASS",
+    "integrity_crs_counts": "PASS",
+    "population_source_values_centroids_unallocated_border_and_unweighted_addresses": "PASS",
+    "exhaustive_baseline_reproduction": {
+      "cells": 18759,
+      "max_error_m": 9.231428066414082e-09
+    },
+    "weighted_statistics_independently_recomputed": "PASS",
+    "connector_thresholds_and_excluded_destination": "PASS",
+    "all_new_geometries_and_four_route_lengths": "PASS",
+    "qgz_relative_local_sources": "PASS",
+    "economic_missing_inputs_refused_and_invalid_coefficients_rejected": "PASS"
+  },
+  "not_executed": [
+    "Field visits",
+    "Occupied residential entrance verification",
+    "Causal recycling response estimation",
+    "Social cost estimation"
+  ]
+}

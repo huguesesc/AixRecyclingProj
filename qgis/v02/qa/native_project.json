@@ -1,0 +1,218 @@
+{
+  "qgis_version": "4.2.3-Belém do Pará",
+  "layer_count": 34,
+  "all_valid": true,
+  "crs": "EPSG:2154",
+  "layers": [
+    {
+      "name": "Address glass distances · unweighted",
+      "count": 15299,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layerid=0|subset=SELECT * FROM distances_origines WHERE \"stream\" = 'Verre' AND \"origin_id\" LIKE 'BAN:%'"
+    },
+    {
+      "name": "BAN addresses · occupancy unknown; no population weights",
+      "count": 15299,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=adresses_ban"
+    },
+    {
+      "name": "Biodéchets",
+      "count": 106,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=collecte|subset=\"stream\" = 'Biodechets'"
+    },
+    {
+      "name": "Boundary cells · population allocation unresolved",
+      "count": 167,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=population_200m|subset=\"boundary_cell\" = 1"
+    },
+    {
+      "name": "Calcul indisponible — gris ≠ distance élevée",
+      "count": 8436,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"network_m\" IS NULL"
+    },
+    {
+      "name": "Centres de calcul — identifiants et valeurs",
+      "count": 18759,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=centres_grille"
+    },
+    {
+      "name": "Distance aller estimée — 100 m — sans pondération démographique",
+      "count": 10323,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"status\" = 'ok'"
+    },
+    {
+      "name": "Emballages et papiers",
+      "count": 306,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=collecte|subset=\"stream\" = 'Biflux'"
+    },
+    {
+      "name": "Excluded routing destinations by stream",
+      "count": 1,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=sites_routage_flux|subset=\"routing_included\" = 0"
+    },
+    {
+      "name": "Food waste · 100m grid · PAV-only",
+      "count": 18759,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=grille_flux_pav_100m|subset=\"stream\" = 'Biodechets'"
+    },
+    {
+      "name": "Food waste · drop-off ONLY",
+      "count": 2452,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=accessibilite_population|subset=\"stream\" = 'Biodechets'"
+    },
+    {
+      "name": "Glass · 200m fiscal-cell centroid distance",
+      "count": 2452,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=accessibilite_population|subset=\"stream\" = 'Verre'"
+    },
+    {
+      "name": "Glass · 25m connector diagnostic; not primary result",
+      "count": 2452,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=verre_seuil25_diagnostic"
+    },
+    {
+      "name": "Hors raccordement maximal de 50 m",
+      "count": 7969,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"status\" = 'snap_over_50m'"
+    },
+    {
+      "name": "INSEE source-flagged cells · inspect documentation",
+      "count": 1733,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=population_200m|subset=\"i_est_200\" = 1"
+    },
+    {
+      "name": "Limite d’Aix-en-Provence",
+      "count": 1,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=commune"
+    },
+    {
+      "name": "Marge de recherche des bornes — 2 km",
+      "count": 1,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=marge_2km"
+    },
+    {
+      "name": "OM — inventaire partiel",
+      "count": 55,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=collecte|subset=\"stream\" = 'OM'"
+    },
+    {
+      "name": "Packaging · 100m grid · PAV-only",
+      "count": 18759,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=grille_flux_pav_100m|subset=\"stream\" = 'Biflux'"
+    },
+    {
+      "name": "Packaging · drop-off ONLY; home service not mapped",
+      "count": 2452,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=accessibilite_population|subset=\"stream\" = 'Biflux'"
+    },
+    {
+      "name": "Population-cell origins · NOT dwelling entrances",
+      "count": 2452,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=origines_population"
+    },
+    {
+      "name": "Réserve — borne exclue",
+      "count": 215,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"omitted_site_uncertain\" = 1"
+    },
+    {
+      "name": "Réserve — marge géographique",
+      "count": 893,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"boundary_uncertain\" = 1"
+    },
+    {
+      "name": "Raccordement exclu — non validé sur le terrain",
+      "count": 1,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=raccordements_bornes|subset=\"routing_included\" = 0"
+    },
+    {
+      "name": "Raccordements des cas de contrôle",
+      "count": 8,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=raccordements_qa"
+    },
+    {
+      "name": "Reconstructed audit routes · not field-verified",
+      "count": 4,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_population_v02.gpkg|layername=trajets_audit"
+    },
+    {
+      "name": "Rues et chemins — repères locaux",
+      "count": 49142,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=fond_voies"
+    },
+    {
+      "name": "Sans trajet vers une borne retenue",
+      "count": 467,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=grille_verre|subset=\"status\" = 'no_route_to_retained_glass'"
+    },
+    {
+      "name": "Segments retenus pour le calcul v0.1",
+      "count": 318941,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=reseau_calcul"
+    },
+    {
+      "name": "Textiles",
+      "count": 20,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=collecte|subset=\"stream\" = 'Textile'"
+    },
+    {
+      "name": "Verre",
+      "count": 351,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=collecte|subset=\"stream\" = 'Verre'"
+    },
+    {
+      "name": "Voies rejetées par le filtre de calcul",
+      "count": 5177,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=fond_voies|subset=\"way_predicate\" = 0"
+    },
+    {
+      "name": "Échantillon de contrôle spatial (8 cas)",
+      "count": 8,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=echantillon_qa"
+    },
+    {
+      "name": "pav129531 — exclue — raccordement 99,6 m",
+      "count": 1,
+      "valid": true,
+      "source": "C:\\Users\\Hugues Esclapez\\Desktop\\october research projects\\AixRecyclingProj\\qgis\\v02\\aix_recycling_context.gpkg|layername=sites_verre|subset=\"id\" = 'pav129531'"
+    }
+  ],
+  "native_layouts_exported": [
+    "Glass · v0.2",
+    "Packaging · drop-off only · v0.2",
+    "Food waste · drop-off only · v0.2"
+  ],
+  "desktop_baseline_open": "USER SCREENSHOT confirms baseline open on 2026-10-11; v0.2 interactive use not yet tested"
+}

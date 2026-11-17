@@ -1,0 +1,194 @@
+{
+  "qgis_version": "4.2.3-Belém do Pará",
+  "read": true,
+  "layers": [
+    {
+      "name": "Biodéchets",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 106,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=collecte|subset=\"stream\" = 'Biodechets'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Calcul indisponible — gris ≠ distance élevée",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 8436,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"network_m\" IS NULL",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Centres de calcul — identifiants et valeurs",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 18759,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=centres_grille",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Distance aller estimée — 100 m — sans pondération démographique",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 10323,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"status\" = 'ok'",
+      "renderer": "categorizedSymbol"
+    },
+    {
+      "name": "Emballages et papiers",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 306,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=collecte|subset=\"stream\" = 'Biflux'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Hors raccordement maximal de 50 m",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 7969,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"status\" = 'snap_over_50m'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Limite d’Aix-en-Provence",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 1,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=commune",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Marge de recherche des bornes — 2 km",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 1,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=marge_2km",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "OM — inventaire partiel",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 55,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=collecte|subset=\"stream\" = 'OM'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Réserve — borne exclue",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 215,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"omitted_site_uncertain\" = 1",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Réserve — marge géographique",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 893,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"boundary_uncertain\" = 1",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Raccordement exclu — non validé sur le terrain",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 1,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=raccordements_bornes|subset=\"routing_included\" = 0",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Raccordements des cas de contrôle",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 8,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=raccordements_qa",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Rues et chemins — repères locaux",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 49142,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=fond_voies",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Sans trajet vers une borne retenue",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 467,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=grille_verre|subset=\"status\" = 'no_route_to_retained_glass'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Segments retenus pour le calcul v0.1",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 318941,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=reseau_calcul",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Textiles",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 20,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=collecte|subset=\"stream\" = 'Textile'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Verre",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 351,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=collecte|subset=\"stream\" = 'Verre'",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Voies rejetées par le filtre de calcul",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 5177,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=fond_voies|subset=\"way_predicate\" = 0",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "Échantillon de contrôle spatial (8 cas)",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 8,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=echantillon_qa",
+      "renderer": "singleSymbol"
+    },
+    {
+      "name": "pav129531 — exclue — raccordement 99,6 m",
+      "valid": true,
+      "crs": "EPSG:2154",
+      "count": 1,
+      "source": "C:/Users/Hugues Esclapez/Desktop/october research projects/AixRecyclingProj/qgis/aix_recycling_access.gpkg|layername=sites_verre|subset=\"id\" = 'pav129531'",
+      "renderer": "singleSymbol"
+    }
+  ],
+  "bookmarks": [
+    "Commune entière",
+    "Centre d’Aix"
+  ],
+  "project_crs": "EPSG:2154",
+  "layer_checks_passed": true,
+  "class_colors": {
+    "0": "#ffffcc",
+    "1": "#c7e9b4",
+    "2": "#7fcdbb",
+    "3": "#41b6c4",
+    "4": "#1d91c0",
+    "5": "#225ea8",
+    "6": "#0c2c84"
+  },
+  "class_colors_passed": true,
+  "human_visual_review": "REQUIRED: inspect apercu_qgis_natif.png and interactive project",
+  "completed_utc": "2026-10-11T20:29:02.637142+00:00",
+  "native_render_saved": "apercu_qgis_natif.png",
+  "render_errors": []
+}
